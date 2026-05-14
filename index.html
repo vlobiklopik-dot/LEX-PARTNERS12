@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LEX PARTNERS — Експертна Юридична Допомога</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #c4a47c;
+            --dark: #0a0a0a;
+            --gray: #161616;
+            --accent: #d4b48c;
+            --text: #f0f0f0;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; scroll-behavior: smooth; }
+        body { font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; background-color: var(--dark); color: var(--text); line-height: 1.6; }
+        
+        /* Шапка сайту */
+        header { position: fixed; width: 100%; top: 0; z-index: 1000; background: rgba(10, 10, 10, 0.98); border-bottom: 1px solid #222; padding: 15px 5%; display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 24px; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; }
+        .logo span { color: var(--primary); }
+        nav a { color: var(--text); text-decoration: none; margin-left: 20px; font-size: 12px; text-transform: uppercase; font-weight: 600; transition: 0.3s; }
+        nav a:hover { color: var(--primary); }
+
+        /* Секції */
+        section { padding: 120px 10%; min-height: 100vh; border-bottom: 1px solid #1a1a1a; }
+        .section-header { text-align: center; margin-bottom: 60px; }
+        .section-header h2 { font-size: 42px; margin-bottom: 15px; letter-spacing: 2px; }
+        .line { width: 100px; height: 4px; background: var(--primary); margin: 0 auto; }
+
+        /* 1. ГОЛОВНА (HERO) */
+        .hero { 
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1453722758971-ea077d89c29c?q=80&w=2070') center/cover; 
+            display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;
+        }
+        .hero h1 { font-size: clamp(32px, 8vw, 70px); margin-bottom: 20px; }
+        .hero p { font-size: 22px; color: var(--primary); margin-bottom: 40px; text-transform: uppercase; letter-spacing: 5px; }
+
+        /* 2. ПРО НАС (Зображення з курсової) */
+        .about-content { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+        .about-img img { width: 100%; border-radius: 4px; box-shadow: 20px 20px 0px var(--primary); }
+
+        /* 3. ПОСЛУГИ */
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; }
+        .s-card { background: var(--gray); padding: 40px; transition: 0.4s; border: 1px solid #222; }
+        .s-card:hover { background: #222; transform: translateY(-10px); border-color: var(--primary); }
+        .s-card i { font-size: 45px; color: var(--primary); margin-bottom: 25px; }
+
+        /* 4. ГАЛЕРЕЯ (Багато фото) */
+        .photo-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 15px; }
+        .photo-gallery img { width: 100%; height: 250px; object-fit: cover; cursor: pointer; transition: 0.5s; filter: brightness(0.7); }
+        .photo-gallery img:hover { filter: brightness(1.1); transform: scale(1.05); }
+
+        /* 5. КОМАНДА */
+        .team-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 30px; }
+        .member { text-align: center; background: var(--gray); padding-bottom: 20px; }
+        .member img { width: 100%; height: 350px; object-fit: cover; margin-bottom: 15px; }
+        .member h4 { color: var(--primary); font-size: 20px; }
+
+        /* 6. ПЕРЕВАГИ (Цифри) */
+        .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; text-align: center; }
+        .stat-val { font-size: 50px; font-weight: bold; color: var(--primary); }
+
+        /* 7. КОНТАКТИ */
+        .contact-box { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; }
+        .contact-form input, .contact-form textarea { width: 100%; padding: 15px; margin-bottom: 15px; background
